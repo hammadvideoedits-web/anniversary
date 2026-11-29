@@ -1,0 +1,6 @@
+{
+  "name": "November 29 — Anniversary Surprise Planner",
+  "description": "A bespoke anniversary celebration planner and live second-by-second memory counter since November 29, 2025 at 6:00 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
